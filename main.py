@@ -13,10 +13,10 @@ def prod_integers(old_inventory: int, new_inventory: int
                   ) -> int:
     """_summary_
 
-    :param num1: _description_
-    :type num1: dict[str, int]
-    :param num2: _description_
-    :type num2: list[int]
+    :param old_inventory: _description_
+    :type old_inventory: int
+    :param new_inventory: _description_
+    :type new_inventory: int
     :return: _description_
     :rtype: int
     """
